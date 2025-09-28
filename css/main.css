@@ -1,0 +1,37 @@
+
+:root{
+  --brand:#0ea5e9;
+  --dark:#0f172a;
+  --light:#f8fafc;
+}
+body{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;background:#ffffff;}
+.navbar-brand img{height:36px;}
+.hero{
+  background: linear-gradient(180deg, rgba(0,0,0,.4), rgba(0,0,0,.7));
+  color:white;
+}
+.section-title{font-weight:700; color:var(--dark);}
+.features .card{transition:transform .2s, box-shadow .2s;}
+.features .card:hover{transform:translateY(-3px); box-shadow:0 10px 24px rgba(0,0,0,.08);}
+
+/* Cars grid (CSS Grid requirement) */
+.cars-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.cars-grid .car-card{border:1px solid #e5e7eb; border-radius:12px; overflow:hidden}
+.cars-grid .car-card img{width:100%; height:220px; object-fit:cover;}
+.cars-grid .car-card .body{padding:1rem}
+.badge-brand{background: var(--brand); color:white;}
+
+/* Flexbox example: footer links */
+.site-footer .links{display:flex; gap:1rem; flex-wrap:wrap}
+
+/* Responsive (Media Queries requirement): tweak grid on small screens */
+@media (max-width: 992px){
+  .cars-grid{grid-template-columns: repeat(2, 1fr);}
+}
+@media (max-width: 576px){
+  .cars-grid{grid-template-columns: 1fr;}
+}

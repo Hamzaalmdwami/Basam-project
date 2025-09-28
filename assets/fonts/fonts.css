@@ -1,0 +1,11 @@
+/* fonts.css - placeholder
+   يجب تنزيل ملفات الخطوط (woff2/woff) ووضعها في مجلد assets/fonts/
+   ثم تعديل @font-face أدناه لتشير إليها */
+
+@font-face {
+  font-family: 'CustomFont';
+  src: url('CustomFont.woff2') format('woff2'),
+       url('CustomFont.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
